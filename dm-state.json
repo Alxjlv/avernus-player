@@ -1,12 +1,17 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-13T04:39:14.714Z",
+  "updated": "2026-12-13T04:40:45.232Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
         "s": 61,
         "l": "Balloon landed against guard tower"
+      },
+      "i4/goreguts-ambush": {
+        "s": 61,
+        "l": "Party ran but got one bike to the fort",
+        "g": 1
       }
     },
     "wl": {},
@@ -40,7 +45,7 @@
         }
       },
       "rum": {},
-      "gw": 1,
+      "gw": 2,
       "coins": 0,
       "rations": 0,
       "log": [
