@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-13T04:27:54.427Z",
+  "updated": "2026-12-13T04:35:26.068Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -12,7 +12,7 @@
     "wl": {},
     "travel": {
       "day": 45,
-      "hour": 0,
+      "hour": 8,
       "linkRest": true,
       "rest": 0,
       "given": 44,
@@ -89,7 +89,7 @@
   "public": {
     "clock": {
       "day": 45,
-      "watch": 1,
+      "watch": 3,
       "rest": 0,
       "weather": {
         "name": "Acid Rain",
