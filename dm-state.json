@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-13T04:35:26.068Z",
+  "updated": "2026-12-13T04:39:14.714Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -40,7 +40,7 @@
         }
       },
       "rum": {},
-      "gw": 0,
+      "gw": 1,
       "coins": 0,
       "rations": 0,
       "log": [
