@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-13T04:40:45.232Z",
+  "updated": "2026-12-13T07:12:43.538Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -11,6 +11,11 @@
       "i4/goreguts-ambush": {
         "s": 61,
         "l": "Party ran but got one bike to the fort",
+        "g": 1
+      },
+      "i4/wazzik": {
+        "s": 61,
+        "l": "It was messy but the party killed him and got away clean-ish",
         "g": 1
       }
     },
@@ -45,7 +50,7 @@
         }
       },
       "rum": {},
-      "gw": 2,
+      "gw": 3,
       "coins": 0,
       "rations": 0,
       "log": [
