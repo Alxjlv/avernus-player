@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-20T08:10:06.249Z",
+  "updated": "2026-12-20T08:12:24.129Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -102,7 +102,9 @@
       "h5": "Crashed Modron Ship?",
       "a5": "Astral pistons?",
       "d5": "Astral pistons?",
-      "j3": "Goreguts?"
+      "j3": "Goreguts gang",
+      "e2": "Tentacular mine - Sand?",
+      "f1": "Drogoloth mines - Sand?"
     }
   },
   "flags": {
