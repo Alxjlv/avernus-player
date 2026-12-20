@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-20T04:17:51.337Z",
+  "updated": "2026-12-20T04:56:10.741Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -37,7 +37,7 @@
       "lo": 30,
       "hi": 60,
       "real": "99",
-      "cond": "acid",
+      "cond": "none",
       "clear": true,
       "comps": {
         "pist": {
@@ -113,8 +113,8 @@
       "watch": 4,
       "rest": 4,
       "weather": {
-        "name": "Acid Rain",
-        "rule": "Unsheltered creatures take 1d6 acid damage per hour.",
+        "name": null,
+        "rule": null,
         "clear": true
       }
     }
