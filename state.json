@@ -3,7 +3,7 @@
   "map": "avernus-alexandrian",
   "fog": true,
   "party": "i4",
-  "updated": "2026-12-20T05:28:34.862Z",
+  "updated": "2026-12-20T08:12:03.830Z",
   "hexes": {
     "h3": {
       "status": "V",
@@ -36,6 +36,14 @@
     "j3": {
       "status": "V",
       "name": "Goreguts?"
+    },
+    "e2": {
+      "status": "R",
+      "name": "Tentacular mine - Sand?"
+    },
+    "f1": {
+      "status": "R",
+      "name": "Drogoloth mines - Sand?"
     }
   }
 }
