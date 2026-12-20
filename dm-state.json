@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-20T03:31:16.142Z",
+  "updated": "2026-12-20T04:13:28.010Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -88,7 +88,9 @@
     "explored": [],
     "rumours": {
       "h2": "Bel's Forge?",
-      "g2": "Haruman's Hill?"
+      "g2": "Haruman's Hill?",
+      "h5": "Crashed Modron Ship?",
+      "a5": "As"
     }
   },
   "flags": {
