@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-20T08:12:24.129Z",
+  "updated": "2026-12-20T08:15:11.215Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -104,7 +104,8 @@
       "d5": "Astral pistons?",
       "j3": "Goreguts gang",
       "e2": "Tentacular mine - Sand?",
-      "f1": "Drogoloth mines - Sand?"
+      "f1": "Drogoloth mines - Sand?",
+      "j5": "The 8th remnant?"
     }
   },
   "flags": {
