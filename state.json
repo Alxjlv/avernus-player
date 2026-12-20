@@ -3,7 +3,7 @@
   "map": "avernus-alexandrian",
   "fog": true,
   "party": "i4",
-  "updated": "2026-12-20T05:12:46.480Z",
+  "updated": "2026-12-20T05:28:34.862Z",
   "hexes": {
     "h3": {
       "status": "V",
@@ -34,7 +34,7 @@
       "name": "Astral pistons?"
     },
     "j3": {
-      "status": "R",
+      "status": "V",
       "name": "Goreguts?"
     }
   }
