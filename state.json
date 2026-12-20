@@ -3,7 +3,7 @@
   "map": "avernus-alexandrian",
   "fog": true,
   "party": "i4",
-  "updated": "2026-12-13T23:05:51.654Z",
+  "updated": "2026-12-20T04:13:41.163Z",
   "hexes": {
     "h3": {
       "status": "V",
@@ -20,6 +20,18 @@
     "g2": {
       "status": "R",
       "name": "Haruman's Hill?"
+    },
+    "h5": {
+      "status": "R",
+      "name": "Crashed Modron Ship?"
+    },
+    "a5": {
+      "status": "R",
+      "name": "Astral pistons?"
+    },
+    "d5": {
+      "status": "R",
+      "name": "Astral pistons?"
     }
   }
 }
