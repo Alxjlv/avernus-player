@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-20T04:13:41.164Z",
+  "updated": "2026-12-20T04:17:51.337Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -21,6 +21,10 @@
       "i4/maggie-and-the-kenku": {
         "s": 62,
         "l": "Shown post hezrou-spike collection"
+      },
+      "i4/test-fire": {
+        "s": 62,
+        "l": "Test fired"
       }
     },
     "wl": {},
