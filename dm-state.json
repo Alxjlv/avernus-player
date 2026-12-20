@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-20T08:15:11.215Z",
+  "updated": "2026-12-20T08:17:45.369Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -42,7 +42,7 @@
       "hi": 60,
       "real": "99",
       "cond": "none",
-      "clear": true,
+      "clear": false,
       "comps": {
         "pist": {
           "st": "rumour",
@@ -125,7 +125,7 @@
       "weather": {
         "name": null,
         "rule": null,
-        "clear": true
+        "clear": false
       }
     }
   }
