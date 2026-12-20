@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-20T08:20:29.647Z",
+  "updated": "2026-12-20T08:24:23.906Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -34,9 +34,9 @@
     "wl": {},
     "travel": {
       "day": 45,
-      "hour": 16,
+      "hour": 21,
       "linkRest": true,
-      "rest": 8,
+      "rest": 13,
       "given": 44,
       "lo": 30,
       "hi": 60,
@@ -120,8 +120,8 @@
   "public": {
     "clock": {
       "day": 45,
-      "watch": 5,
-      "rest": 8,
+      "watch": 6,
+      "rest": 13,
       "weather": {
         "name": "Rain of Stones",
         "rule": "Unsheltered: DC 12 Con save each watch or 1d6 bludgeoning per hour.",
