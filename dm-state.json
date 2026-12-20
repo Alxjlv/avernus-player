@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-20T05:12:46.480Z",
+  "updated": "2026-12-20T05:20:09.355Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -30,9 +30,9 @@
     "wl": {},
     "travel": {
       "day": 45,
-      "hour": 12,
+      "hour": 16,
       "linkRest": true,
-      "rest": 4,
+      "rest": 8,
       "given": 44,
       "lo": 30,
       "hi": 60,
@@ -111,8 +111,8 @@
   "public": {
     "clock": {
       "day": 45,
-      "watch": 4,
-      "rest": 4,
+      "watch": 5,
+      "rest": 8,
       "weather": {
         "name": null,
         "rule": null,
