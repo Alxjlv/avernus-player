@@ -3,7 +3,7 @@
   "map": "avernus-alexandrian",
   "fog": true,
   "party": "i4",
-  "updated": "2026-12-20T08:12:03.830Z",
+  "updated": "2026-12-20T08:12:24.129Z",
   "hexes": {
     "h3": {
       "status": "V",
@@ -35,7 +35,7 @@
     },
     "j3": {
       "status": "V",
-      "name": "Goreguts?"
+      "name": "Goreguts gang"
     },
     "e2": {
       "status": "R",
