@@ -3,7 +3,7 @@
   "map": "avernus-alexandrian",
   "fog": true,
   "party": "i4",
-  "updated": "2026-12-20T08:12:24.129Z",
+  "updated": "2026-12-20T08:15:11.215Z",
   "hexes": {
     "h3": {
       "status": "V",
@@ -44,6 +44,10 @@
     "f1": {
       "status": "R",
       "name": "Drogoloth mines - Sand?"
+    },
+    "j5": {
+      "status": "R",
+      "name": "The 8th remnant?"
     }
   }
 }
