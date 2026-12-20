@@ -1,7 +1,7 @@
 {
   "version": 1,
   "map": "avernus-alexandrian",
-  "updated": "2026-12-20T03:28:39.670Z",
+  "updated": "2026-12-20T03:31:16.142Z",
   "dm": {
     "log": {
       "i4/redcap-gate": {
@@ -17,6 +17,10 @@
         "s": 61,
         "l": "It was messy but the party killed him and got away clean-ish",
         "g": 1
+      },
+      "i4/maggie-and-the-kenku": {
+        "s": 62,
+        "l": "Shown post hezrou-spike collection"
       }
     },
     "wl": {},
@@ -30,7 +34,7 @@
       "hi": 60,
       "real": "99",
       "cond": "acid",
-      "clear": false,
+      "clear": true,
       "comps": {
         "pist": {
           "st": "unknown",
@@ -78,7 +82,7 @@
         "spark": false
       }
     },
-    "lastSession": 61
+    "lastSession": 62
   },
   "hexes": {
     "explored": [],
@@ -104,7 +108,7 @@
       "weather": {
         "name": "Acid Rain",
         "rule": "Unsheltered creatures take 1d6 acid damage per hour.",
-        "clear": false
+        "clear": true
       }
     }
   }
